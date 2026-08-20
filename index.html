@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#080808">
+  <title>BIØ APOCALYPSE — Emoções</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-emotion="feliz">
+
+  <div id="intro" class="intro-screen">
+    <div class="intro-bg"></div>
+    <div class="intro-content">
+      <div class="intro-symbol">BIØ</div>
+      <p class="intro-warning">BIOLOGICAL EMOTION DATABASE</p>
+      <h1>CLICK TO ENTER</h1>
+      <p class="intro-sub">Entre no arquivo de emoções do BIØ APOCALYPSE</p>
+      <button id="enterBtn">ENTRAR</button>
+    </div>
+  </div>
+
+  <div id="app" class="app hidden">
+    <header class="topbar">
+      <div class="brand">
+        <span class="brand-mark">BIØ</span>
+        <span class="brand-name">APOCALYPSE</span>
+      </div>
+      <div class="status"><span></span> DATABASE ONLINE</div>
+    </header>
+
+    <main>
+      <section class="hero">
+        <p class="eyebrow">ARQUIVO BIØ // EMOTION SYSTEM</p>
+        <h1>EMOÇÕES</h1>
+        <p>Estados emocionais capazes de alterar o comportamento, os atributos e o desempenho de um indivíduo.</p>
+      </section>
+
+      <section class="emotion-layout">
+        <aside class="emotion-menu">
+          <p class="menu-label">SELECIONE UMA EMOÇÃO</p>
+          <div id="emotionButtons"></div>
+        </aside>
+
+        <section class="emotion-panel">
+          <div class="panel-glow"></div>
+          <div class="emotion-head">
+            <div class="face-frame">
+              <img id="emotionImage" src="assets/feliz.png" alt="Ícone da emoção">
+            </div>
+            <div>
+              <p class="eyebrow" id="emotionCode">EMOTION 01</p>
+              <h2 id="emotionName">FELIZ</h2>
+              <p id="emotionDescription">Estado de alegria e energia positiva.</p>
+            </div>
+          </div>
+
+          <div class="stats-grid">
+            <article class="info-card">
+              <span class="card-label">EFEITO</span>
+              <strong id="effect">+ ATITUDE</strong>
+              <p id="effectText">Aumenta a disposição para agir.</p>
+            </article>
+            <article class="info-card">
+              <span class="card-label">ATRIBUTOS</span>
+              <div id="attributes" class="attribute-list"></div>
+            </article>
+          </div>
+
+          <div class="evolution">
+            <div class="section-title">
+              <span>EVOLUÇÃO</span>
+              <small>LINHA EMOCIONAL</small>
+            </div>
+            <div id="evolutionTrack" class="evolution-track"></div>
+          </div>
+        </section>
+      </section>
+
+      <section class="attributes-section">
+        <div class="section-title">
+          <span>ATRIBUTOS</span>
+          <small>BIØ SYSTEM</small>
+        </div>
+        <div class="attribute-cards">
+          <div><b>HP</b><span>Pontos de vida</span></div>
+          <div><b>ENERGIA</b><span>Capacidade de ação</span></div>
+          <div><b>ATAQUE</b><span>Potência ofensiva</span></div>
+          <div><b>DEFESA</b><span>Resistência</span></div>
+          <div><b>VELOCIDADE</b><span>Agilidade</span></div>
+          <div><b>EVASIVA</b><span>Chance de evitar ataques</span></div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <span>BIØ APOCALYPSE</span>
+      <span>EMOTION DATABASE // 204</span>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
